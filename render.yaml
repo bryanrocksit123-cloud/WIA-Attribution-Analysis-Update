@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: fihnance-attribution-analysis-updater
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: ACCESS_SLUG
+        value: wia-fihnance-qtr-update-7f4c29b8
